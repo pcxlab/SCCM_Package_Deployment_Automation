@@ -1,0 +1,1 @@
+Import-Module "C:\Modules\New-PackageModule\New-Package.psd1" -Force
